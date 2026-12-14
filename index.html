@@ -105,6 +105,14 @@ h2{color:#0b3460;border-bottom:2px solid #0e447c}h2 .no{color:#2e7fc2}
 .tier{border:2px solid #d7e6f5;padding:18px;border-radius:8px}.tier.feat{border-color:#ffb627}
 .tier b{font-size:1.5rem}.tier p{color:#4c6076;font-size:.9rem}
 .tier a{display:block;text-align:center;padding:12px;background:#0e447c;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;font-family:ui-monospace,Menlo,monospace;font-size:.85rem}
+.topsocials{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+.topsocials a{display:inline-flex;align-items:center;gap:7px;border:2px solid #0e447c;background:#fff;color:#16283c;text-decoration:none;font-family:var(--mono);font-size:.8rem;font-weight:700;padding:9px 14px;border-radius:999px;min-height:44px}
+.topsocials a b{color:#b97a00}.topsocials small{color:#4c6076;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase}
+.photostrip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 4px}
+.photostrip figure{border:2px solid #0e447c;background:#fff;padding:4px}
+.photostrip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.photostrip figcaption{font-size:.68rem;padding:6px 4px 2px;text-align:center;border:0}
+@media(max-width:560px){.photostrip{gap:7px}.topsocials a{padding:8px 11px;font-size:.74rem}}
 </style>
 </head>
 <body>
@@ -126,8 +134,8 @@ h2{color:#0b3460;border-bottom:2px solid #0e447c}h2 .no{color:#2e7fc2}
 </div>
 <p class="fine">555 number + .example email = deliberately fake. On a real Trade Door page these buttons ring your real phone.</p>
 
-<figure class="hero-photo"><img src="images/crew.jpg" alt="Utility line crew with multiple bucket trucks restoring power lines" width="1200" height="800" fetchpriority="high"><figcaption><span class="tag">Real sample photo — not Joe's crew or job</span><b>The Crew At Work</b>Open-license stock-style photo showing the kind of hero image a real electrician's page leads with. Credit below in gallery.</figcaption></figure>
-<div class="sheet" role="img" aria-label="CAD blueprint single-line diagram: utility feed through breaker and transformer to a 200 amp panel with branch circuits">
+<div class="topsocials" aria-label="Sample social links — placeholders"><a href="#" aria-label="Sample Facebook placeholder"><b>f</b> Facebook<small>sample</small></a><a href="#" aria-label="Sample Instagram placeholder"><b>◎</b> Instagram<small>sample</small></a><a href="#" aria-label="Sample Google Reviews placeholder"><b>G</b> Google Reviews<small>sample</small></a><a href="#" aria-label="Sample YouTube placeholder"><b>▶</b> YouTube<small>sample</small></a></div><figure class="hero-photo"><img src="images/crew.jpg" alt="Utility line crew with multiple bucket trucks restoring power lines" width="1200" height="800" fetchpriority="high"><figcaption><span class="tag">Real sample photo — not Joe's crew or job</span><b>The Crew At Work</b>Open-license stock-style photo showing the kind of hero image a real electrician's page leads with. Credit below in gallery.</figcaption></figure>
+<div class="photostrip"><figure><img src="images/bucket.jpg" alt="Bucket truck at a utility pole" loading="lazy"><figcaption>Bucket truck · sample photo, credited in gallery</figcaption></figure><figure><img src="images/substation.jpg" alt="Electrical substation yard" loading="lazy"><figcaption>Substation yard · sample photo</figcaption></figure><figure><img src="images/transformer.jpg" alt="Massive power transformer under test" loading="lazy"><figcaption>The big iron · sample photo</figcaption></figure></div><div class="sheet" role="img" aria-label="CAD blueprint single-line diagram: utility feed through breaker and transformer to a 200 amp panel with branch circuits">
 <svg viewBox="0 0 1000 430" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace,Menlo,Consolas,monospace">
 <defs>
 <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7fd4ff"/></marker>
